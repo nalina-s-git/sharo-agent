@@ -1,0 +1,5 @@
+__pycache__/
+sharo_state.json
+.env
+*.mp4
+carousel_*.png
